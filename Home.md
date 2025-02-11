@@ -1,4 +1,4 @@
-#### **Project Concept**
+# Project Concept
 
 **Game Title**: _______  
 **Genre**: Survival, Casual
@@ -7,17 +7,16 @@
 **Main Gameplay Focus**: _______ (e.g., Exploration, combat, puzzle-solving)
 
 ---
-#### **1. Player Control**  
-This section describes how the player controls the game and interacts with the world. Consider the controls, perspective, and key actions that drive the gameplay.  
+# 1. Player Control
+
 In this game, you control a **[character or role]**.  
 - **Controller Type**: Keyboard & Mouse, Console Controller
 - **Perspective**: _______ (e.g., first-person, third-person, side-scroller, isometric, top-down)  
-- **Basic Actions**: _______ (e.g., walk, jump, pick up objects, interact with the environment)  
+- **Basic Actions**: Walk, Run, Jump, Crouch, Attack
 - **Special Interactions**: _______ (e.g., use items, open doors, talk to NPCs)
 
 ---
-#### **2. Game Mechanics**  
-Game mechanics are the systems and rules that guide player actions. This section helps you define the core actions players will take to achieve their goals and how they interact with the game.  
+# 2. Game Mechanics
 
 - **Core Mechanics**: _______ (e.g., jumping, running, shooting, solving puzzles)  
 - **Resources**: _______ (e.g., inventory items, health, stamina, points)  
@@ -33,8 +32,8 @@ Game mechanics are the systems and rules that guide player actions. This section
   - **Rewards**: _______ (e.g., unlocking new levels, gaining power-ups, earning achievements)
 
 ---
-#### **3. Game Loop**  
-The game loop describes how players interact with the game through a cycle of actions and decisions. This section defines how players progress and repeat gameplay in your game.  
+# 3. Game Loop
+
 - **Initial Action**: _______ (e.g., start level, enter area, talk to NPC)  
 - **Player Decision**: _______ (e.g., solve a puzzle, fight an enemy, explore)  
 - **Result**: _______ (e.g., gain item, unlock area, lose health)  
@@ -42,23 +41,23 @@ The game loop describes how players interact with the game through a cycle of ac
 - **Repetition**: _______ (e.g., continue to solve puzzles, fight enemies, explore more areas)
 
 ---
-#### **4. Sound & Effects**  
-Sound and visual effects enhance the player's experience and make the game world feel alive. In this section, define the key effects that will bring your game to life.  
+# 4. Sound & Effects
+
 - **Action Sound Effects**: _______ (e.g., picking up items, jumping, completing tasks)  
 - **Environmental Sounds**: _______ (e.g., nature sounds, city ambiance, background music)  
 - **Visual Effects**: _______ (e.g., particle effects, lighting on interactions, visual feedback for actions)  
 - **Optional Effects**: _______ (e.g., weather effects, unique sounds for special actions)
 
 ---
-#### **5. User Interface**  
-The user interface (UI) is how information is presented to the player. Think about the essential screens and UI elements the player will interact with.  
+# 5. User Interface
+
 - **Main UI Elements**: _______ (e.g., score, health, inventory, timer)  
 - **Start Screen**: _______ (e.g., title, play button, options button)  
 - **End Screen**: _______ (e.g., summary of progress, achievements, final score, completion time)
 
 ---
-#### **6. Other Features**  
-This section highlights any additional features that make your game unique or add extra value to the experience.  
+# 6. Other Features
+
 - **Key Features**:  
   - **[Feature 1]**: _______ (e.g., relaxing gameplay, puzzle-solving elements)  
   - **[Feature 2]**: _______ (e.g., replayability, hidden objectives)  
