@@ -58,26 +58,25 @@ Upon tutorial completion, Player begins Level 1.
 - **Player Decision**: Enter combat
 - **Result**: Unlock animal log? Receive whatever that animal drops
 - **Feedback**: Combat SFX, health bar updates, notified by UI if item gained is new
-- **Repetition**: Explore area
-<br>
+- **Repetition**: Explore area  
+
 - **Initial Action**: Start Level 1
 - **Player Decision**: Interact with a non-combat object that you can get resources from
 - **Result**: Gain drops from object
 - **Feedback**: Object changes to its "plundered" state or disappears, notified by UI if item gained is new
-- **Repetition**: Explore area
-<br>
+- **Repetition**: Explore area  
+
 - **Initial Action**: Start Level 1 
 - **Player Decision**: _______ (e.g., solve a puzzle, fight an enemy, explore)  
 - **Result**: _______ (e.g., gain item, unlock area, lose health)  
 - **Feedback**: _______ (e.g., visual cues, sound effects, score updates)  
-- **Repetition**: _______ (e.g., continue to solve puzzles, fight enemies, explore more areas)
-
+- **Repetition**: _______ (e.g., continue to solve puzzles, fight enemies, explore more areas)  
 
 - **Initial Action**: _______ (e.g., start level, enter area, talk to NPC)  
 - **Player Decision**: _______ (e.g., solve a puzzle, fight an enemy, explore)  
 - **Result**: _______ (e.g., gain item, unlock area, lose health)  
 - **Feedback**: _______ (e.g., visual cues, sound effects, score updates)  
-- **Repetition**: _______ (e.g., continue to solve puzzles, fight enemies, explore more areas)
+- **Repetition**: _______ (e.g., continue to solve puzzles, fight enemies, explore more areas)  
 
 ---
 # 4. Sound & Effects
