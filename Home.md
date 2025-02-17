@@ -54,21 +54,21 @@ Upon tutorial completion, Player begins Level 1.
 
 ## Level 1
 
-- **Initial Action**: Start Level 1  
+- **Initial Action**: Explore area
 - **Player Decision**: Enter combat
 - **Result**: Unlock animal log? Receive whatever that animal drops
 - **Feedback**: Combat SFX, health bar updates, notified by UI if item gained is new
 - **Repetition**: Explore area
 <br />
 
-- **Initial Action**: Start Level 1
+- **Initial Action**: Explore area
 - **Player Decision**: Interact with a non-combat object that you can get resources from
 - **Result**: Gain drops from object
 - **Feedback**: Object changes to its "plundered" state or disappears, notified by UI if item gained is new
 - **Repetition**: Explore area
 <br />
 
-- **Initial Action**: Start Level 1 
+- **Initial Action**: Explore area
 - **Player Decision**: _______ (e.g., solve a puzzle, fight an enemy, explore)  
 - **Result**: _______ (e.g., gain item, unlock area, lose health)  
 - **Feedback**: _______ (e.g., visual cues, sound effects, score updates)  
