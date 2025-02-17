@@ -34,6 +34,43 @@ In this game, you control a **[character or role]**.
 ---
 # 3. Game Loop
 
+## Introduction
+
+- **Initial Action**: Start Game
+- **Player Decision**: Speak to [whoever's in charge of the bunker]
+- **Result**: Trigger Call To Action Tutorial
+- **Feedback**: Enter cutscene tutorial - disabled controls, begin character dialogue
+- **Repetition**: Explore bunker for lore (maybe some npcs or interactable objects)
+
+**Call To Action Tutorial:** Player is given overall goal for the game. Upon completion, Player begins Basics Tutorial (optional).
+
+**Basics Tutorial:** Player learns:
+- UI (health, etc. see below)
+- Movement using controller type (see above)
+- Basic actions (again, see above)
+- Combat tutorial??
+Upon tutorial completion, Player begins Level 1.
+
+## Level 1
+
+- **Initial Action**: Start Level 1  
+- **Player Decision**: Enter combat
+- **Result**: Unlock animal log? Receive whatever that animal drops
+- **Feedback**: Combat SFX, health bar updates, notified by UI if item gained is new
+- **Repetition**: Explore area
+
+- **Initial Action**: Start Level 1
+- **Player Decision**: Interact with a non-combat object that you can get resources from
+- **Result**: Gain drops from object
+- **Feedback**: Object changes to its "plundered" state or disappears, notified by UI if item gained is new
+- **Repetition**: Explore area
+
+- **Initial Action**: Start Level 1 
+- **Player Decision**: _______ (e.g., solve a puzzle, fight an enemy, explore)  
+- **Result**: _______ (e.g., gain item, unlock area, lose health)  
+- **Feedback**: _______ (e.g., visual cues, sound effects, score updates)  
+- **Repetition**: _______ (e.g., continue to solve puzzles, fight enemies, explore more areas)
+
 - **Initial Action**: _______ (e.g., start level, enter area, talk to NPC)  
 - **Player Decision**: _______ (e.g., solve a puzzle, fight an enemy, explore)  
 - **Result**: _______ (e.g., gain item, unlock area, lose health)  
