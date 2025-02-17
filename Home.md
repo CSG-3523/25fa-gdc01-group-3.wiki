@@ -49,6 +49,7 @@ In this game, you control a **[character or role]**.
 - Movement using controller type (see above)
 - Basic actions (again, see above)
 - Combat tutorial??
+
 Upon tutorial completion, Player begins Level 1.
 
 ## Level 1
@@ -59,17 +60,20 @@ Upon tutorial completion, Player begins Level 1.
 - **Feedback**: Combat SFX, health bar updates, notified by UI if item gained is new
 - **Repetition**: Explore area
 
+
 - **Initial Action**: Start Level 1
 - **Player Decision**: Interact with a non-combat object that you can get resources from
 - **Result**: Gain drops from object
 - **Feedback**: Object changes to its "plundered" state or disappears, notified by UI if item gained is new
 - **Repetition**: Explore area
 
+
 - **Initial Action**: Start Level 1 
 - **Player Decision**: _______ (e.g., solve a puzzle, fight an enemy, explore)  
 - **Result**: _______ (e.g., gain item, unlock area, lose health)  
 - **Feedback**: _______ (e.g., visual cues, sound effects, score updates)  
 - **Repetition**: _______ (e.g., continue to solve puzzles, fight enemies, explore more areas)
+
 
 - **Initial Action**: _______ (e.g., start level, enter area, talk to NPC)  
 - **Player Decision**: _______ (e.g., solve a puzzle, fight an enemy, explore)  
