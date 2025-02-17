@@ -65,7 +65,7 @@ Upon tutorial completion, Player begins Level 1.
 - **Result**: Gain drops from object
 - **Feedback**: Object changes to its "plundered" state or disappears, notified by UI if item gained is new
 - **Repetition**: Explore area  
-
+  
 - **Initial Action**: Start Level 1 
 - **Player Decision**: _______ (e.g., solve a puzzle, fight an enemy, explore)  
 - **Result**: _______ (e.g., gain item, unlock area, lose health)  
