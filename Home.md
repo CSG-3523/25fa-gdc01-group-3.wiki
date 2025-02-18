@@ -1,35 +1,35 @@
 # Project Concept
 
-**Game Title**: _______  
+**Game Title**: Testing Grounds
 **Genre**: Survival, Casual
-**Core Objective**: _______ (e.g., Solve puzzles, defeat enemies, complete tasks)  
-**Theme/Goal**: _______ (e.g., Environmental awareness, survival, exploration)  
-**Main Gameplay Focus**: _______ (e.g., Exploration, combat, puzzle-solving)
+**Core Objective**: Survive the wasteland that used to be earth, dodge enemies, collect biodata, solve puzzles with biodata inventory, etc   
+**Theme/Goal**: Post apocalypse
+**Main Gameplay Focus**:exploration 
 
 ---
 # 1. Player Control
 
 In this game, you control a human.  
 - **Controller Type**: Keyboard & Mouse, Console Controller
-- **Perspective**: Third-person/Isometric (e.g., first-person, third-person, side-scroller, isometric, top-down)  
+- **Perspective**: Third-person/Isometric 
 - **Basic Actions**: Walk, Run, Jump, Crouch(?), Attack
 - **Special Interactions**: Environmental interactions (doors, pick up items, etc.), Talk to NPCs(?)
 
 ---
 # 2. Game Mechanics
 
-- **Core Mechanics**: _______ (e.g., jumping, running, shooting, solving puzzles)  
-- **Resources**: _______ (e.g., inventory items, health, stamina, points)  
+- **Core Mechanics**: Finding creatures, scanning creatures, avoiding hostile creatures, solving puzzles, using inventory to interact with world 
+- **Resources**: inventory, bio-data, hp
 - **Rules**:  
-  - **Resource Usage**: _______ (e.g., how health is consumed, how points are earned, how items are used)  
-  - **Action Limitations**: _______ (e.g., actions restricted by stamina, number of jumps allowed, or cooldown time)  
-  - **Penalties for Failure**: _______ (e.g., losing health, resetting progress, time penalties)  
-- **Conflict**: _______ (e.g., time limits, enemies, environmental obstacles)  
-- **Boundaries**: _______ (e.g., physical boundaries, level limits, restricted actions)  
+  - **Resource Usage**: health is drained by getting hit by hostiles, scan bio-life, bio life matter gives u boosts in inventory, use bio life to solve puzzles (insert like keys) 
+  - **Action Limitations**: limited by strength level and what biodata u have, all stats subject to change via biodata buffs
+  - **Penalties for Failure**: every death, randomly lose 2 biodata 
+- **Conflict**: surviving hostile world, time limit
+- **Boundaries**: cliffs, rocks, buildings, level boxes, border
 - **Outcomes**:  
-  - **Winning Conditions**: _______ (e.g., completing a level, defeating a boss, achieving a high score)  
-  - **Failure Conditions**: _______ (e.g., losing all health, running out of time)  
-  - **Rewards**: _______ (e.g., unlocking new levels, gaining power-ups, earning achievements)
+  - **Winning Conditions**: get to the pickup point by the end of the timer 
+  - **Failure Conditions**: not at the pickup point at timer end 
+  - **Rewards**: biodata buffs, unlocking new paths foward
 
 ---
 # 3. Game Loop
