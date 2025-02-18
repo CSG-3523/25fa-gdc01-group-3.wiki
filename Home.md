@@ -85,13 +85,13 @@ Upon tutorial completion, Player begins Level 1.
 # 4. Sound & Effects
 
 - **Action Sound Effects**: Crafting, Item Pick-Up, Walking  
-- **Environmental Sounds**: Desert/Post-Apocalyptic ambiance and music  
+- **Environmental Sounds**: Desert/Post-Apocalyptic ambiance and music, Damage taken SFX  
 - **Visual Effects**: Confetti VFX when item crafted/delivered  
 
 ---
 # 5. User Interface
 
-- **Main UI Elements**: Inventory, Quest menu(?), Time Elapsed  
+- **Main UI Elements**: Inventory, Quest menu(?), Time Elapsedl, Health, Equipped Item  
 - **Start Screen**: Title, Level 1 and Level 2 button, Exit Button
 - **End Screen**: Completion Time, Congratulations, Exit and Restart Buttons
 
