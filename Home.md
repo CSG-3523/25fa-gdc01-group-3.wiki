@@ -9,11 +9,11 @@
 ---
 # 1. Player Control
 
-In this game, you control a **[character or role]**.  
+In this game, you control a human.  
 - **Controller Type**: Keyboard & Mouse, Console Controller
-- **Perspective**: _______ (e.g., first-person, third-person, side-scroller, isometric, top-down)  
-- **Basic Actions**: Walk, Run, Jump, Crouch, Attack
-- **Special Interactions**: _______ (e.g., use items, open doors, talk to NPCs)
+- **Perspective**: Third-person/Isometric (e.g., first-person, third-person, side-scroller, isometric, top-down)  
+- **Basic Actions**: Walk, Run, Jump, Crouch(?), Attack
+- **Special Interactions**: Environmental interactions (doors, pick up items, etc.), Talk to NPCs(?)
 
 ---
 # 2. Game Mechanics
