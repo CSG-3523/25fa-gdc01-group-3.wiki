@@ -1,7 +1,8 @@
 # Overview
 **Title:** Testing Grounds
 
-**Genre:** 
+**Genre:** Casual Survival Crafting
+
 **Platform:** PC/Web
 
 **Target Audience:** 
