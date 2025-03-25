@@ -1,37 +1,37 @@
-Overview
-Title: 
-Genre: 
-Platform: PC/Web
-Target Audience: 
+# Overview
+** Title: 
+** Genre: 
+** Platform: PC/Web
+** Target Audience: 
 
-Game Concept:
-
-
-X-Statement:
+** Game Concept:
 
 
-Game Premise:
+** X-Statement:
 
 
-Game Level Requirements:
-Minimum of 2 levels: 
-HUD: 
-Third-Person Controller: Standard third-person view for navigating the environment.
-Menu and End Scenes: Includes a main menu and a results screen showing survival progress, crafted items, and objectives completed.
-Game Objects:
-
-Game Controls:
-Movement: 
-Interact:
-Crafting Menu:
-Pause/Inventory: ESC to pause, view inventory, and map.
-
-Game Flow and Mechanics:
-Start Screen:
-
-Main Gameplay:
-
-End Screen:
+** Game Premise:
 
 
-Game End Conditions:
+** Game Level Requirements:
+** Minimum of 2 levels: 
+** HUD: 
+** Third-Person Controller: Standard third-person view for navigating the environment.
+** Menu and End Scenes: Includes a main menu and a results screen showing survival progress, crafted items, and objectives completed.
+** Game Objects:
+
+** Game Controls:
+*** Movement: 
+*** Interact:
+*** Crafting Menu:
+*** Pause/Inventory: ESC to pause, view inventory, and map.
+
+** Game Flow and Mechanics:
+*** Start Screen:
+
+*** Main Gameplay:
+
+*** End Screen:
+
+
+** Game End Conditions:
