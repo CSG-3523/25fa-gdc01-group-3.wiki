@@ -18,6 +18,7 @@
 
 **Game Level Requirements:**
 - **Minimum of 2 levels:**
+-- Level 1: focusing on early survival (gathering food and basic shelter), and another for exploration and resource management in more dangerous areas with hostile wildlife.
 - **HUD:** 
 - **Third-Person Controller: Standard third-person view for navigating the environment.**
 - **Menu and End Scenes: Includes a main menu and a results screen showing survival progress, crafted items, and objectives completed.**
