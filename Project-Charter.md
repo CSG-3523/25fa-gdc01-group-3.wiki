@@ -1,5 +1,3 @@
-
-***
 # Testing Grounds
 
 **Project name:** Testing Grounds
