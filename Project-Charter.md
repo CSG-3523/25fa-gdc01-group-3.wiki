@@ -27,3 +27,16 @@
 
 ***
 
+## Project Objectives
+1. 
+
+
+
+***
+
+## Project Deliverables
+
+- **Developer Version:**
+- **Game Assets:**
+- **Project Documentation:**
+- **Playable Game::
