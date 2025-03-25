@@ -1,9 +1,13 @@
 # Project Concept
 
 **Game Title**: Testing Grounds
+
 **Genre**: Survival, Casual
+
 **Core Objective**: Survive the wasteland that used to be earth, dodge enemies, collect biodata, solve puzzles with biodata inventory, etc   
+
 **Theme/Goal**: Post apocalypse
+
 **Main Gameplay Focus**:exploration 
 
 ---
