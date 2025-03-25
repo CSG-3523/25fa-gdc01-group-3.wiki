@@ -22,18 +22,19 @@
 - **Menu and End Scenes: Includes a main menu and a results screen showing survival progress, crafted items, and objectives completed.**
 - **Game Objects:**
 
-** Game Controls:
-*** Movement: 
-*** Interact:
-*** Crafting Menu:
-*** Pause/Inventory: ESC to pause, view inventory, and map.
 
-** Game Flow and Mechanics:
-*** Start Screen:
+**Game Controls:**
+- **Movement:**
+- **Interact:**
+- **Crafting Menu:**
+- **Pause/Inventory: ESC to pause, view inventory, and map.**
 
-*** Main Gameplay:
+**Game Flow and Mechanics:**
+- **Start Screen:**
 
-*** End Screen:
+- **Main Gameplay:**
+
+- **End Screen:**
 
 
-** Game End Conditions:
+- **Game End Conditions:**
