@@ -22,7 +22,6 @@
 - **Menu and End Scenes: Includes a main menu and a results screen showing survival progress, crafted items, and objectives completed.**
 - **Game Objects:**
 
-
 **Game Controls:**
 - **Movement:**
 - **Interact:**
@@ -31,10 +30,8 @@
 
 **Game Flow and Mechanics:**
 - **Start Screen:**
-
 - **Main Gameplay:**
-
 - **End Screen:**
 
 
-- **Game End Conditions:**
+**Game End Conditions:**
