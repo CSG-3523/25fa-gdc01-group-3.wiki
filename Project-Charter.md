@@ -59,4 +59,14 @@
 
 ## Project Scope
 - **Game Design:**
-- **
+- **Level and UI Design:**
+- **Programming**
+- **Quality Assurance:**
+
+**Out of Scope:** Multiplayer aspects
+
+
+
+***
+
+
