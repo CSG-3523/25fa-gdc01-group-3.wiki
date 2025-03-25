@@ -40,3 +40,23 @@
 - **Game Assets:**
 - **Project Documentation:**
 - **Playable Game:**
+
+
+
+***
+
+
+## Timeline
+- **Project Launch:** Week 1
+- **Core Systems:** Week 2
+...
+- **Testing and Troubleshooting:** Week End - 1
+- **Final Build:** Week End
+
+
+***
+
+
+## Project Scope
+- **Game Design:**
+- **
