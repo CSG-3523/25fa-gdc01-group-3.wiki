@@ -58,11 +58,11 @@ Upon tutorial completion, Player begins Level 1.
 
 ## Level 1
 
--**Initial Action:** Explore the wasteland
--**Player Decision:** Scan, Attack, Flee, Use Resource
--**Result:** Collect resources, gain data, unlock area
--**Feedback:** Environmental cues (visuals for resources or dangers, sound effects for ambiance), map updates
--**Repetition:** Continue to explore, encountering new areas, resources, and creatures
+- **Initial Action:** Explore the wasteland
+- **Player Decision:** Scan, Attack, Flee, Use Resource
+- **Result:** Collect resources, gain data, unlock area
+- **Feedback:** Environmental cues (visuals for resources or dangers, sound effects for ambiance), map updates
+- **Repetition:** Continue to explore, encountering new areas, resources, and creatures
 
 ---
 # 4. Sound & Effects
