@@ -1,13 +1,13 @@
 # Overview
-- **Title**: 
-** Genre: 
-** Platform: PC/Web
-** Target Audience: 
+**Title:** 
+**Genre:** 
+**Platform:** PC/Web
+**Target Audience:** 
 
 ** Game Concept:
 
 
-** X-Statement:
+**X-Statement:**
 
 
 ** Game Premise:
