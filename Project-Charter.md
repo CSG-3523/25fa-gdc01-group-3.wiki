@@ -39,4 +39,4 @@
 - **Developer Version:**
 - **Game Assets:**
 - **Project Documentation:**
-- **Playable Game::
+- **Playable Game:**
