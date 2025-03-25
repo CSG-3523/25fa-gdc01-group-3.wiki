@@ -13,3 +13,12 @@
 
 
 ## Project Overview
+
+**Purpose:**
+
+**Team Members**
+- **Executive Lead Designer:**
+- **Executive Lead Programmer:**
+- **Executive Lead QA Manager:**
+- **Lead Artist:** Blaine Grimes
+
