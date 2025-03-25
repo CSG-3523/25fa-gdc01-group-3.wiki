@@ -70,3 +70,9 @@
 ***
 
 
+## Stakeholders
+**Internal stakeholders**
+- **Executive Lead Designer:** In charge of overall game design and game mechanics
+- **Executive Lead Programmer:** Ensures coding works and the scripts properly integrate with the core features
+- **Executive Lead QA Manager:** Finds and records any bugs or errors and assists the Lead Programmer in resolving the issue
+- **Lead Artist:** Head of asset design and management who was absent so they didn't get the executive title
