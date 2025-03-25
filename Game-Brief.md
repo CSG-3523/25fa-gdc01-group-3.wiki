@@ -16,11 +16,11 @@
 
 
 **Game Level Requirements:**
-***Minimum of 2 levels:***
-** HUD: 
-** Third-Person Controller: Standard third-person view for navigating the environment.
-** Menu and End Scenes: Includes a main menu and a results screen showing survival progress, crafted items, and objectives completed.
-** Game Objects:
+- **Minimum of 2 levels:**
+- **HUD:** 
+- **Third-Person Controller: Standard third-person view for navigating the environment.**
+- **Menu and End Scenes: Includes a main menu and a results screen showing survival progress, crafted items, and objectives completed.**
+- **Game Objects:**
 
 ** Game Controls:
 *** Movement: 
