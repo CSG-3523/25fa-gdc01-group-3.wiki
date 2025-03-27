@@ -30,11 +30,11 @@ Players who enjoy
 ***
 
 ## Project Objectives
-1. Implement varied AI creature behaviors to simulate an active ecosystem
-2. Present a rich, explorable environment that encourages players to wander
-3. Develop an engaging and rewarding system for crafting items and upgrading equipment
-4. Design and balance a challenging, but fair system of single player combat against various creatures
-5. Maintain a high framerate with minimal lag throughout all gameplay
+* Implement varied AI creature behaviors to simulate an active ecosystem
+* Present a rich, explorable environment that encourages players to wander
+* Develop an engaging and rewarding system for crafting items and upgrading equipment
+* Design and balance a challenging, but fair system of single player combat against various creatures
+* Maintain a high framerate with minimal lag throughout all gameplay
 
 
 
@@ -116,6 +116,6 @@ Players who enjoy
 ***
 
 ## Success Criteria
-1. The game is completed on time and within specified design parameters
-2. The game is received well critically, both by journalists and the public
-3. The game is completed within the allotted budget
+* The game is completed on time and within specified design parameters
+* The game is received well critically, both by journalists and the public
+* The game is completed within the allotted budget
