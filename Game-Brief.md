@@ -42,9 +42,10 @@ You are one such selection. Now, you must rise to the surface of the Earth, disc
 **Health and Status Items:**
 
 # Game Controls:
-- **Movement:** WASD for movement, mouse for camera control.
+- **Movement:** WASD for movement, mouse for camera control. (Shift sprint?)
 - **Interact:** E? Could also use mouse button and E for inventory.
 - **Crafting Menu:** 
+- **Biodata Compendium:**
 - **Pause/Inventory:** ESC to pause, view inventory, and map.
 
 # Game Flow and Mechanics:
