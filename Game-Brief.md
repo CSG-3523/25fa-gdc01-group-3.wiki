@@ -39,13 +39,13 @@ You are one such selection. Now, you must rise to the surface of the Earth, disc
 
 **Shelters and Campsites:**
 
-**Health and Status Items:**
+**Health and Status Items:** Food, water, bandages/salves?
 
 # Game Controls:
-- **Movement:** WASD for movement, mouse for camera control. (Shift sprint?)
+- **Movement:** WASD for movement, mouse for camera control. (Space: jump, Shift: sprint?)
 - **Interact:** E? Could also use mouse button and E for inventory.
 - **Crafting Menu:** 
-- **Biodata Compendium:**
+- **Biodata Compendium:** B?
 - **Pause/Inventory:** ESC to pause, view inventory, and map.
 
 # Game Flow and Mechanics:
