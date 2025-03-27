@@ -12,7 +12,9 @@ Testing Grounds is a survival game in which players traverse a post-nuclear Eart
 
 # X-Statement:
 You have been selected to document the surface of a post-nuclear Earth to determine its viability for humanity to return. Survive!
+
 Alternatively
+
 The fate of Humanity rests in your hands. Explore. Document. Survive. Do not fail.
 
 # Game Premise:
