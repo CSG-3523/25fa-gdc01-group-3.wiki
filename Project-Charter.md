@@ -15,7 +15,7 @@
 
 ## Project Overview
 
-**Purpose:**
+**Purpose:** A casual crafting game set in a post-apocalyptic world
 
 **Team Members**
 - **Executive Lead Designer:** Julia Gaskin
@@ -59,7 +59,7 @@
 
 
 ## Project Scope
-- **Game Design:**
+- **Game Design:** Development of the core gameplay and mechanics, such as an inventory, crafting
 - **Level and UI Design:**
 - **Programming**
 - **Quality Assurance:**
