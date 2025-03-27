@@ -4,9 +4,9 @@
 
 **Project Owner:** :)
 
-**Start Date:** Now
+**Start Date:** 3/25/25
 
-**Estimated Launch Date:** Later
+**Estimated Launch Date:** 5/9/25
 
 
 
@@ -37,6 +37,7 @@
 ## Project Deliverables
 
 - **Developer Version:**
+- **Mechanics:**
 - **Game Assets:**
 - **Project Documentation:**
 - **Playable Game:**
@@ -50,8 +51,8 @@
 - **Project Launch:** Week 1
 - **Core Systems:** Week 2
 ...
-- **Testing and Troubleshooting:** Week End - 1
-- **Final Build:** Week End
+- **Testing and Troubleshooting:** Week 15
+- **Final Build:** Week 16
 
 
 ***
