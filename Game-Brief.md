@@ -12,6 +12,8 @@ Testing Grounds is a survival game in which players traverse a post-nuclear Eart
 
 # X-Statement:
 You have been selected to document the surface of a post-nuclear Earth to determine its viability for humanity to return. Survive!
+Alternatively
+The fate of Humanity rests in your hands. Explore. Document. Survive. Do not fail.
 
 # Game Premise:
 In the wake of nuclear war, humanity has fled to underground colonies to escape the global fallout, awaiting the day the surface becomes habitable once again. A century has passed, and the facilities are failing; in a desperate bid for survival, colonial authorities have selected a small group of humanity's best and brightest (or so they say) to ascend and survey the surface to determine its habitability.
