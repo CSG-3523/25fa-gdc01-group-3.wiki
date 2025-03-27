@@ -18,9 +18,9 @@
 **Purpose:**
 
 **Team Members**
-- **Executive Lead Designer:**
-- **Executive Lead Programmer:**
-- **Executive Lead QA Manager:**
+- **Executive Lead Designer:** Julia Gaskin
+- **Executive Lead Programmer:** William Gulick
+- **Executive Lead QA Manager:** Cormac Bulmer
 - **Lead Artist:** Blaine Grimes
 
 
@@ -36,11 +36,11 @@
 
 ## Project Deliverables
 
-- **Developer Version:**
-- **Mechanics:**
-- **Game Assets:**
-- **Project Documentation:**
-- **Playable Game:**
+- **Developer Version:** A basic version used by developers to test and implement new assets and mechanics
+- **Mechanics:** Game functions that provide a fun experience for the player
+- **Game Assets:** All Models and UI elements used in the final build of the game
+- **Project Documentation:** Documentation following 
+- **Playable Game:** An enjoyable and functional build of the game that we ship with all mechanics and levels included
 
 
 
