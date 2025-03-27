@@ -15,7 +15,9 @@
 
 ## Project Overview
 
-**Purpose:** A casual crafting game set in a post-apocalyptic world
+**Purpose:** A casual crafting game set in a post-apocalyptic world. Players will traverse a post-nuclear Earth, documenting flora and fauna while doing their best to survive in a foreign environment. Players must manage resources in order to maintain a stable supply of food and water and construct shelters for warmth. This game provides a unique survival experience with its apocalyptic atmosphere, unusual wildlife, and emphasis on conservation.
+
+Players who enjoy
 
 **Team Members**
 - **Executive Lead Designer:** Julia Gaskin
