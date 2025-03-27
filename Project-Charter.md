@@ -30,7 +30,11 @@ Players who enjoy
 ***
 
 ## Project Objectives
-1. 
+1. Implement varied AI creature behaviors to simulate an active ecosystem
+2. Present a rich, explorable environment that encourages players to wander
+3. Develop an engaging and rewarding system for crafting items and upgrading equipment
+4. Design and balance a challenging, but fair system of single player combat against various creatures
+5. Maintain a high framerate with minimal lag throughout all gameplay
 
 
 
