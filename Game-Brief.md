@@ -8,7 +8,7 @@
 **Target Audience:** 
 
 **Game Concept:**
-
+Testing Grounds is a survival game in which players traverse a post-nuclear Earth, documenting flora and fauna while doing their best to survive in a foreign environment. Players must manage resources in order to maintain a stable supply of food and water and construct shelters for warmth. This game provides a unique survival experience with its apocalyptic atmosphere, unusual wildlife, and emphasis on conservation.
 
 **X-Statement:**
 You have been selected to document the surface of a post-nuclear Earth to determine its viability for humanity to return. Survive!
