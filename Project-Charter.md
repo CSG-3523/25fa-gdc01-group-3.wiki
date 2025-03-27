@@ -50,9 +50,12 @@ Players who enjoy
 
 
 ## Timeline
-- **Project Launch:** Week 1
-- **Core Systems:** Week 2
-...
+- **Project Launch:** Week 7
+- **Core Systems:** Week 8-8
+- **Asset Creation:** Week 10
+- **Inventory System:** Week 11-12
+- **Crafting System:** Week 13
+- **Level Assembly:** Week 14
 - **Testing and Troubleshooting:** Week 15
 - **Final Build:** Week 16
 
@@ -62,9 +65,9 @@ Players who enjoy
 
 ## Project Scope
 - **Game Design:** Development of the core gameplay and mechanics, such as an inventory, crafting
-- **Level and UI Design:**
-- **Programming**
-- **Quality Assurance:**
+- **Level and UI Design:** Making a visually appealing and interesting Environment and Menu design
+- **Programming:** Functional and well optimized code that implements the game mechanics
+- **Quality Assurance:** Testing and debugging to assure an optimal and efficient game without any errors
 
 **Out of Scope:** Multiplayer aspects
 
