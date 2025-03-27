@@ -23,21 +23,20 @@ You are one such selection. Now, you must rise to the surface of the Earth, disc
 - Level 1: Focuses on early survival (e.g. food, shelter, warmth).
 - Level 2: Exploration and resource management. Interaction with increasingly hostile flora/fauna.
 - **HUD:** 
-- **Third-Person Controller: Standard third-person view for navigating the environment.**
-- **Menu and End Scenes: Includes a main menu and a results screen showing survival progress, crafted items, and objectives completed.**
+- **Third-Person Controller:** Standard third-person view for navigating the environment.
+- **Menu and End Scenes:** Includes a main menu and a results screen showing survival progress, crafted items, and objectives completed.
 
-## Game Objects:
+# Game Objects:
 
-**Game Controls:**
+# Game Controls:
 - **Movement:**
 - **Interact:**
 - **Crafting Menu:**
 - **Pause/Inventory: ESC to pause, view inventory, and map.**
 
-**Game Flow and Mechanics:**
+# Game Flow and Mechanics:
 - **Start Screen:**
 - **Main Gameplay:**
 - **End Screen:**
 
-
-**Game End Conditions:**
+# Game End Conditions:
