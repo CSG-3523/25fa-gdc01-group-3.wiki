@@ -32,9 +32,13 @@ You are one such selection. Now, you must rise to the surface of the Earth, disc
 
 # Game Objects:
 **Resource Nodes:**
+
 **Crafting Tools:**
+
 **Wildlife:**
+
 **Shelters and Campsites:**
+
 **Health and Status Items:**
 
 # Game Controls:
