@@ -36,10 +36,18 @@ You are one such selection. Now, you must rise to the surface of the Earth, disc
 
 # Game Flow and Mechanics:
 1. **Start Screen:**
-> - Splash screen with title and music.
-> - Buttons: Play, Settings, Credits, Quit.
+- Splash screen with title and music.
+- Buttons: Play, Settings, Credits, Quit.
 
 2. **Main Gameplay:**
+- Explore the environment while **a)** documenting wildlife and **b)** gathering resources.
+- Day/night cycle with rotating environmental challenges (e.g. visibility, cold/heat).
+- Players craft tools and shelter to defend themselves against wildlife and environmental challenges.
+- Wildlife encounters with varying difficulty.
+
 3. **End Screen:**
+- Displays the player's score (cycles survived).
+- Buttons: Replay, Main Menu, Quit.
 
 # Game End Conditions:
+The game ends when players complete Level 2 (milestone pending). Players win by successfully surviving and documenting all wildlife.
