@@ -37,7 +37,7 @@ You are one such selection. Now, you must rise to the surface of the Earth, disc
 
 **Wildlife:**
 
-**Shelters and Campsites:**
+**Shelters and Campsites:** Pop-up tents, campfires.
 
 **Health and Status Items:** Food, water, bandages/salves?
 
