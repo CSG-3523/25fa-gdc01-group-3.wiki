@@ -31,6 +31,11 @@ You are one such selection. Now, you must rise to the surface of the Earth, disc
 - **Menu and End Scenes:** Includes a main menu and a results screen showing survival progress, crafted items, and objectives completed.
 
 # Game Objects:
+**Resource Nodes:**
+**Crafting Tools:**
+**Wildlife:**
+**Shelters and Campsites:**
+**Health and Status Items:**
 
 # Game Controls:
 - **Movement:** WASD for movement, mouse for camera control.
