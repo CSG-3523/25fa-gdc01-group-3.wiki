@@ -116,3 +116,6 @@ Players who enjoy
 ***
 
 ## Success Criteria
+1. The game is completed on time and within specified design parameters
+2. The game is received well critically, both by journalists and the public
+3. The game is completed within the allotted budget
