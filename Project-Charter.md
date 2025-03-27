@@ -101,7 +101,10 @@ Players who enjoy
 ***
 
 ## Risk Management
-
+**Delays in Asset Creation:** Pre-made assets for efficiency.
+**Technical Challenges:** Organized github branches and consistent check-ins.
+**Balance Issues in Gameplay:** Frequent player testing to confirm difficulty and feasibility of challenges.
+**Budget Overruns:** Not applicable (we are not spending money nor getting paid).
 
 ***
 
