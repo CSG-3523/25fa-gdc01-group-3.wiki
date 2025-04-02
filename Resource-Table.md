@@ -1,1 +1,1 @@
-- Iron
+- Wooden Stick - Basic material - common - 99 - Axe, Pickaxe
