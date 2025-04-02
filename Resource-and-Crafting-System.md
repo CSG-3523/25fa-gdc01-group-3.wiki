@@ -9,5 +9,7 @@
 # Consumables Table 
 
 - MRE - Restores HP - +10 HP - Instant - 10
-- Meat - Restores HP - +20 HP - Instant - 10
+- Fruit - Restores HP - +15 HP - Instant - 10
+- Cooked Meat - Restores HP - +20 HP - Instant - 10
+- Health Potion - Fully Restores HP - +15 HP - Instant - 10
 - Tranq Bomb - Puts creatures to sleep - Stops creatures moving - 5 seconds - 5
