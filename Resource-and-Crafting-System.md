@@ -1,7 +1,13 @@
+# Materials Table
+
 - Wooden Stick - Basic material - common - 99 - Hammer, Spear
 - Bone - Basic material - Uncommon - 50 - Keys
 - Carapace - insect Bio-data material - common - 99 - Hammmer
 - Scale - Reptile Bio-data material - Uncommon - 50 - Spear
 - Fur - Mammal Bio-data material - Rare - 10 - Cloth
 
+# Consumables Table 
 
+- MRE - Restores HP - +10 HP - Instant - 10
+- Meat - Restores HP - +20 HP - Instant - 10
+- Tranq Bomb - Puts creatures to sleep - Stops creatures moving - 5 seconds - 5
