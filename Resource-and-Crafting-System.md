@@ -22,6 +22,6 @@
 |-----------|--------------|-----------------------|---------------|---------------|
 | 001       | Hammer       | Wooden stick, Carapace| Depth 2       | None          |
 | 002       | Spear        | Wooden stick, scale   | Depth 2       | None          |
-| 003       | Bone Key     | Bone                  | Depth 1       | Hammer        |
+| 003       | Bone Key     | Bone                  | Depth 1       | Spear         |
 | 004       | Cloth        | Fur                   | Depth 1       | None          |
 | 005       | Leather      | Fur, Scale            | Depth 2       | None          |
